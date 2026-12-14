@@ -10,7 +10,7 @@ export const INDEXABLE_PATH_BLURBS = Object.freeze({
 })
 
 /** 未設定時の仮オリジン（本番は VITE_SITE_ORIGIN で上書き） */
-export const DEFAULT_SITE_ORIGIN = 'https://charatalk-guide.vercel.app'
+export const DEFAULT_SITE_ORIGIN = 'https://charatalk-techo.jp'
 
 /**
  * @param {string | undefined | null} raw

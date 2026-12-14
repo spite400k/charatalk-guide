@@ -52,7 +52,7 @@ npm run dev
 1. **公式プロダクトの正式名称**（「DMM キャラトーク」表記の確定）
 2. **公式ベース URL**（現状: `https://example.com/dmm-charatalk-official`）
 3. **アフィリエイト発行ドメイン／プログラム名**（全年齢用アカウントで新規発行）
-4. **本番ドメイン**（仮デフォルト: `https://charatalk-guide.vercel.app`）
+4. **本番ドメイン**: `https://charatalk-techo.jp`（`VITE_SITE_ORIGIN` デフォルト）
 5. **掲載キャラ**（現状は `sample-a` / `sample-b` のプレースホルダ。`affiliateUrl` 未設定）
 6. **GSC 検証タグ**（新規プロパティ。既存サイトのタグ流用禁止）
 7. プライバシー／特商法の掲載粒度

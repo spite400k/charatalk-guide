@@ -2,7 +2,7 @@
 
 export const SITE_ORIGIN = (
   import.meta.env.VITE_SITE_ORIGIN?.replace(/\/+$/, '') ||
-  'https://charatalk-guide.vercel.app'
+  'https://charatalk-techo.jp'
 ) as string
 
 export const SITE_NAME = 'はじめてのキャラトーク手帖' as const

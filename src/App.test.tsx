@@ -24,6 +24,9 @@ describe('App routes', () => {
     expect(
       screen.getByRole('heading', { name: 'このサイトについて' }),
     ).toBeInTheDocument()
+    expect(
+      screen.getByText(/Vercel Analytics による匿名のアクセス解析/),
+    ).toBeInTheDocument()
     expect(screen.getAllByText('リンク準備中').length).toBeGreaterThan(0)
   })
 

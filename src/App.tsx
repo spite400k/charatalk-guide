@@ -1,6 +1,7 @@
 import { Route, Routes } from 'react-router-dom'
 import { DocumentMeta } from './components/DocumentMeta'
 import { Layout } from './components/Layout'
+import { WebAnalytics } from './components/WebAnalytics'
 import { DiagnosisPage } from './pages/DiagnosisPage'
 import { HomePage } from './pages/HomePage'
 
@@ -8,6 +9,7 @@ function App() {
   return (
     <>
       <DocumentMeta />
+      <WebAnalytics />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />

@@ -11,6 +11,7 @@ DMM キャラトーク向けの**全年齢・非公式**ガイド／アフィリ
 - oxlint
 - `generate-seo` → Vite build → `prerender`（SSR 文字列）
 - Vercel rewrite（`vercel.json`）
+- Vercel Web Analytics（`@vercel/analytics`、本番ビルドのみ）
 
 ## ルート
 
@@ -55,8 +56,14 @@ npm run dev
 4. **本番ドメイン**: `https://charatalk-techo.jp`（`VITE_SITE_ORIGIN` デフォルト）
 5. **掲載キャラ**（現状は `sample-a` / `sample-b` のプレースホルダ。`affiliateUrl` 未設定）
 6. **GSC 検証タグ**（新規プロパティ。既存サイトのタグ流用禁止）
-7. プライバシー／特商法の掲載粒度
+7. 特商法の掲載粒度
 8. `/diagnosis` の本実装（3問診断）
+
+## アクセス解析（プライバシー）
+
+本番では Vercel Web Analytics による**匿名のアクセス解析**のみを利用します。個人を特定するデータは集めず、Cookie も Analytics が使うもの以外は使いません（LP の `#about` にも同趣旨を記載）。
+
+デプロイ後、Vercel プロジェクトダッシュボードの **Analytics** タブで Web Analytics を有効にしてください。コード側の `<Analytics />` だけではダッシュボードにデータが流れません。
 
 ## 制約
 

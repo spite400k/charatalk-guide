@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import { absoluteUrl, seoForPath, SITE_NAME } from '../lib/seoMeta'
+import { absoluteUrl, seoForPath, SITE_NAME, SITE_ORIGIN } from '../lib/seoMeta'
 
 function setMetaByName(name: string, content: string) {
   let el = document.querySelector(`meta[name="${name}"]`)
@@ -39,6 +39,7 @@ export function DocumentMeta() {
   useEffect(() => {
     const seo = seoForPath(pathname)
     const url = absoluteUrl(seo.path)
+    const image = `${SITE_ORIGIN}${seo.ogImagePath}`
     document.title = seo.title
     setMetaByName('description', seo.description)
     setCanonical(url)
@@ -46,8 +47,10 @@ export function DocumentMeta() {
     setMetaByProperty('og:description', seo.description)
     setMetaByProperty('og:url', url)
     setMetaByProperty('og:site_name', SITE_NAME)
+    setMetaByProperty('og:image', image)
     setMetaByName('twitter:title', seo.title)
     setMetaByName('twitter:description', seo.description)
+    setMetaByName('twitter:image', image)
   }, [pathname])
 
   return null

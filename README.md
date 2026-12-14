@@ -46,6 +46,19 @@ npm run dev
 
 解決順（キャラ CTA）: **env > data.affiliateUrl > 未発行（「リンク準備中」＋ハブ／公式フォールバック）**
 
+## サイト画像（`public/`）
+
+| ファイル | 用途 |
+| --- | --- |
+| `og-default.jpg` | OG / Twitter 共有（1200×630） |
+| `og-default.svg` | テキスト向けフォールバック |
+| `hero-notebook.webp` / `.jpg` | LP ヒーロー背景イラスト |
+| `favicon.svg` / `favicon-32.png` | ファビコン |
+| `apple-touch-icon.png` | iOS ホーム画面アイコン |
+| `icon-192.png` | 汎用アプリアイコン |
+
+オリジナルの手帖＋吹き出しモチーフ（公式ロゴ・既存キャラは含まない）。再生成は `scripts/build-site-images.mjs`（要 `sharp` とソース JPEG）。
+
 ## TODO（未確認プレースホルダ）
 
 公式・アフィの一次情報が揃うまで、次は仮のままです。

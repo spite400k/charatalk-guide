@@ -13,6 +13,19 @@ export function HomePage() {
   return (
     <main>
       <section id="top" className="hero" aria-labelledby="hero-brand">
+        <div className="hero-visual">
+          <picture>
+            <source srcSet="/hero-notebook.webp" type="image/webp" />
+            <img
+              src="/hero-notebook.jpg"
+              alt="はじめてのキャラトーク手帖のモチーフ。開いた手帖と吹き出しのパステルイラスト"
+              width={1600}
+              height={900}
+              decoding="async"
+              fetchPriority="high"
+            />
+          </picture>
+        </div>
         <div className="hero-inner">
           <p className="hero-kicker">非公式ガイド</p>
           <h1 id="hero-brand">{brandName}</h1>

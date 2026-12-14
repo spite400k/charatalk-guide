@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+.oxlintcache
+*.tsbuildinfo
+.DS_Store
+package-lock.json
+public/sitemap.xml
+public/robots.txt

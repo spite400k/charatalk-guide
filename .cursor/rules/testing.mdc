@@ -1,0 +1,15 @@
+---
+description: charatalk-guide testing expectations
+alwaysApply: true
+---
+
+# Testing
+
+- テストランナーは Vitest + Testing Library。`npm test` で通す。
+- 機能追加・バグ修正時は関連テストを追加または更新する。
+- 必須カバレッジ（MVP）:
+  - アフィリエイト解決（env > data > fallback）
+  - 成人マーカー混入ガード（リポジトリに成人向け標識が無いこと）
+  - LP の主要セクション表示（任意のスモーク）
+- `npm run lint`（oxlint）と `npm run build`（seo → tsc → vite → prerender）も緑を維持する。
+- 成人マーカー検査はソース全体を対象にし、ガード用ファイル自体の自己一致は除外または断片結合で回避する。

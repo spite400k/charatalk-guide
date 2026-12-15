@@ -18,6 +18,11 @@ describe('App routes', () => {
       screen.getByRole('heading', { level: 1, name: 'はじめてのキャラトーク手帖' }),
     ).toBeInTheDocument()
     expect(
+      screen.getByRole('img', {
+        name: /男女のオリジナル人型AIキャラが吹き出しで話しかけ/,
+      }),
+    ).toBeInTheDocument()
+    expect(
       screen.getByRole('heading', { name: 'DMM キャラトークとは' }),
     ).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'キャラ一例' })).toBeInTheDocument()

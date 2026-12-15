@@ -7,8 +7,8 @@ export const SITE_ORIGIN = (
 
 export const SITE_NAME = 'はじめてのキャラトーク手帖' as const
 
-/** 共有 OG 画像パス（MVP は簡易 SVG を後で差し替え可） */
-export const DEFAULT_OG_IMAGE_PATH = '/og-default.svg' as const
+/** 共有 OG 画像（1200×630 JPEG） */
+export const DEFAULT_OG_IMAGE_PATH = '/og-default.jpg' as const
 
 export type SeoPath = '/' | '/diagnosis'
 

@@ -19,7 +19,7 @@ describe('App routes', () => {
     ).toBeInTheDocument()
     expect(
       screen.getByRole('img', {
-        name: /はじめてのキャラトーク手帖のモチーフ/,
+        name: /オリジナルAIキャラが吹き出しで話しかけ/,
       }),
     ).toBeInTheDocument()
     expect(

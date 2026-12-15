@@ -18,7 +18,7 @@ export function HomePage() {
             <source srcSet="/hero-notebook.webp" type="image/webp" />
             <img
               src="/hero-notebook.jpg"
-              alt="はじめてのキャラトーク手帖のモチーフ。開いた手帖と吹き出しのパステルイラスト"
+              alt="はじめてのキャラトーク手帖のモチーフ。ホログラム風のオリジナルAIキャラが吹き出しで話しかけ、開いた手帖の上に浮かぶパステルイラスト"
               width={1600}
               height={900}
               decoding="async"

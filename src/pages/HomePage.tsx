@@ -6,6 +6,8 @@ import {
   aboutSiteBody,
   affiliateDisclosureShort,
   brandName,
+  heroBubbleLeft,
+  heroBubbleRight,
   heroLead,
 } from '../lib/copy'
 
@@ -18,7 +20,7 @@ export function HomePage() {
             <source srcSet="/hero-notebook.webp" type="image/webp" />
             <img
               src="/hero-notebook.jpg"
-              alt="はじめてのキャラトーク手帖のモチーフ。男女のオリジナル人型AIキャラが吹き出しで話しかけ、開いた手帖からほのかに光るパステルイラスト"
+              alt=""
               width={1600}
               height={900}
               decoding="async"
@@ -26,6 +28,10 @@ export function HomePage() {
             />
           </picture>
         </div>
+        <ul className="hero-bubbles" aria-label="キャラからのひとこと">
+          <li className="hero-bubble hero-bubble--left">{heroBubbleLeft}</li>
+          <li className="hero-bubble hero-bubble--right">{heroBubbleRight}</li>
+        </ul>
         <div className="hero-inner">
           <p className="hero-kicker">非公式ガイド</p>
           <h1 id="hero-brand">{brandName}</h1>

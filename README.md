@@ -50,14 +50,14 @@ npm run dev
 
 | ファイル | 用途 |
 | --- | --- |
-| `og-default.jpg` | OG / Twitter 共有（1200×630） |
-| `og-default.svg` | テキスト向けフォールバック |
-| `hero-notebook.webp` / `.jpg` | LP ヒーロー背景イラスト |
-| `favicon.svg` / `favicon-32.png` | ファビコン |
+| `og-default.jpg` | OG / Twitter 共有（1200×630・文字なし） |
+| `og-default.svg` | 図形のみのフォールバック（文字なし） |
+| `hero-notebook.webp` / `.jpg` | LP ヒーロー背景イラスト（吹き出しは空） |
+| `favicon.svg` / `favicon-32.png` | ファビコン（イニシャル等の文字なし） |
 | `apple-touch-icon.png` | iOS ホーム画面アイコン |
 | `icon-192.png` | 汎用アプリアイコン |
 
-オリジナルの男女人型 AI キャラ＋手帖／吹き出しモチーフ（公式ロゴ・既存キャラは含まない）。再生成は `scripts/build-site-images.mjs`（要 `sharp` とソース JPEG）。
+オリジナルの男女人型 AI キャラ＋手帖／空吹き出しモチーフ（公式ロゴ・既存キャラ・画像内文字は含まない）。タイトル・説明・吹き出し文言は HTML / meta（`og:title` 等）側。再生成は `scripts/build-site-images.mjs`（要 `sharp` と文字なしソース JPEG）。
 
 ## TODO（未確認プレースホルダ）
 

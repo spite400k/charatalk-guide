@@ -57,7 +57,7 @@ npm run dev
 | `apple-touch-icon.png` | iOS ホーム画面アイコン |
 | `icon-192.png` | 汎用アプリアイコン |
 
-オリジナルのホログラム風 AI キャラ＋手帖／吹き出しモチーフ（公式ロゴ・既存キャラは含まない）。再生成は `scripts/build-site-images.mjs`（要 `sharp` とソース JPEG）。
+オリジナルの男女人型 AI キャラ＋手帖／吹き出しモチーフ（公式ロゴ・既存キャラは含まない）。再生成は `scripts/build-site-images.mjs`（要 `sharp` とソース JPEG）。
 
 ## TODO（未確認プレースホルダ）
 

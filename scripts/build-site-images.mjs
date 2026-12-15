@@ -123,22 +123,19 @@ async function buildIcons() {
 }
 
 function writeFaviconSvg() {
-  // Soft hologram companion + speech bubble mark (original, no logos)
+  // Pair mark: two soft speech-bubble faces (original, no logos)
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="${BRAND}">
   <rect width="64" height="64" rx="14" fill="#e8f3f5"/>
-  <ellipse cx="30" cy="36" rx="16" ry="18" fill="#7ec8c9" fill-opacity="0.95"/>
-  <ellipse cx="30" cy="36" rx="16" ry="18" fill="#ffffff" fill-opacity="0.28"/>
-  <circle cx="24" cy="22" r="2.2" fill="#7ec8c9"/>
-  <circle cx="36" cy="22" r="2.2" fill="#7ec8c9"/>
-  <circle cx="25.5" cy="34" r="1.6" fill="#1c2a32"/>
-  <circle cx="34.5" cy="34" r="1.6" fill="#1c2a32"/>
-  <path d="M27 40c1.4 1.6 4.6 1.6 6 0" fill="none" stroke="#1c2a32" stroke-width="1.4" stroke-linecap="round"/>
-  <circle cx="23" cy="37.5" r="2.2" fill="#f3b6b0" fill-opacity="0.7"/>
-  <circle cx="37" cy="37.5" r="2.2" fill="#f3b6b0" fill-opacity="0.7"/>
-  <ellipse cx="48" cy="18" rx="9" ry="7.5" fill="#f3d5c4"/>
-  <circle cx="45.5" cy="18" r="1.2" fill="#ffffff"/>
-  <circle cx="48" cy="18" r="1.2" fill="#ffffff"/>
-  <circle cx="50.5" cy="18" r="1.2" fill="#ffffff"/>
+  <ellipse cx="24" cy="30" rx="14" ry="12" fill="#9fd0d6"/>
+  <path d="M20 40l-2 6 8-4z" fill="#9fd0d6"/>
+  <circle cx="20" cy="28" r="1.5" fill="#1c2a32"/>
+  <circle cx="28" cy="28" r="1.5" fill="#1c2a32"/>
+  <path d="M21 33c1.2 1.4 4.8 1.4 6 0" fill="none" stroke="#1c2a32" stroke-width="1.3" stroke-linecap="round"/>
+  <ellipse cx="42" cy="34" rx="14" ry="12" fill="#f3d5c4"/>
+  <path d="M46 44l2 6-8-4z" fill="#f3d5c4"/>
+  <circle cx="38" cy="32" r="1.5" fill="#1c2a32"/>
+  <circle cx="46" cy="32" r="1.5" fill="#1c2a32"/>
+  <path d="M39 37c1.2 1.4 4.8 1.4 6 0" fill="none" stroke="#1c2a32" stroke-width="1.3" stroke-linecap="round"/>
 </svg>
 `
   writeFileSync(join(publicDir, 'favicon.svg'), svg, 'utf8')
@@ -155,12 +152,10 @@ function writeOgSvg() {
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
-  <ellipse cx="420" cy="280" rx="120" ry="140" fill="#7ec8c9" fill-opacity="0.9"/>
-  <circle cx="380" cy="250" r="10" fill="#1c2a32"/>
-  <circle cx="460" cy="250" r="10" fill="#1c2a32"/>
-  <path d="M390 310c20 24 60 24 80 0" fill="none" stroke="#1c2a32" stroke-width="8" stroke-linecap="round"/>
-  <ellipse cx="700" cy="180" rx="110" ry="80" fill="#f3d5c4"/>
-  <ellipse cx="860" cy="240" rx="90" ry="70" fill="#cfe6ea"/>
+  <ellipse cx="360" cy="250" rx="90" ry="100" fill="#9fd0d6" fill-opacity="0.85"/>
+  <ellipse cx="560" cy="250" rx="90" ry="100" fill="#f3d5c4" fill-opacity="0.9"/>
+  <ellipse cx="780" cy="180" rx="90" ry="70" fill="#cfe6ea"/>
+  <ellipse cx="900" cy="260" rx="80" ry="60" fill="#f3d5c4"/>
   <rect x="280" y="420" width="420" height="70" rx="12" fill="#1f6f7a" fill-opacity="0.2"/>
   <text x="120" y="560" font-family="Georgia, 'Hiragino Mincho ProN', serif" font-size="48" fill="#1c2a32">${escapeXml(BRAND)}</text>
 </svg>

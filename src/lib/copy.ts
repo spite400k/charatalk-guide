@@ -5,6 +5,11 @@ export const brandName = 'はじめてのキャラトーク手帖'
 export const heroLead =
   'DMM キャラトークを初めて使う方向けに、入り口の見方とキャラ一例の探し方を整理した非公式ガイドです。'
 
+/** ヒーロー画像の空吹き出しに HTML で重ねる短文（画像側に文字は焼かない） */
+export const heroBubbleLeft = 'はじめまして'
+
+export const heroBubbleRight = '手帖をひらいてみよう'
+
 export const affiliateDisclosureShort =
   '当サイトの一部リンクはアフィリエイト（成果報酬型）です。'
 

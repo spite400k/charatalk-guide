@@ -17,11 +17,11 @@ describe('App routes', () => {
     expect(
       screen.getByRole('heading', { level: 1, name: 'はじめてのキャラトーク手帖' }),
     ).toBeInTheDocument()
-    expect(
-      screen.getByRole('img', {
-        name: /男女のオリジナル人型AIキャラが吹き出しで話しかけ/,
-      }),
-    ).toBeInTheDocument()
+    expect(screen.getByText('はじめまして')).toBeInTheDocument()
+    expect(screen.getByText('手帖をひらいてみよう')).toBeInTheDocument()
+    const heroImg = document.querySelector('.hero-visual img')
+    expect(heroImg).toBeTruthy()
+    expect(heroImg).toHaveAttribute('alt', '')
     expect(
       screen.getByRole('heading', { name: 'DMM キャラトークとは' }),
     ).toBeInTheDocument()
